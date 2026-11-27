@@ -1,0 +1,13 @@
+{
+  "system": "rag-baseline",
+  "n_questions": 15,
+  "mean_fact_coverage": 0.649,
+  "mean_citation_precision": 0.6,
+  "mean_citation_recall": 0.567,
+  "mean_retrieval_recall": 0.567,
+  "mean_latency_s": 66.68,
+  "total_tokens": 65597,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "embed_model": "BAAI/bge-m3",
+  "top_k": 8
+}

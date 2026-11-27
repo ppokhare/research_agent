@@ -1,0 +1,716 @@
+{
+  "pinned_on": "2026-11-24",
+  "source": "arXiv API export.arxiv.org/api/query (latest version as of 2026-11-24)",
+  "count": 100,
+  "papers": {
+    "2310.11453": {
+      "version": "v1",
+      "pinned_id": "2310.11453v1",
+      "title": "BitNet: Scaling 1-bit Transformers for Large Language Models",
+      "updated": "2023-10-17T17:59:15Z",
+      "published": "2023-10-17T17:59:15Z"
+    },
+    "2307.03172": {
+      "version": "v3",
+      "pinned_id": "2307.03172v3",
+      "title": "Lost in the Middle: How Language Models Use Long Contexts",
+      "updated": "2023-11-20T23:09:34Z",
+      "published": "2023-07-06T17:54:11Z"
+    },
+    "2309.17453": {
+      "version": "v4",
+      "pinned_id": "2309.17453v4",
+      "title": "Efficient Streaming Language Models with Attention Sinks",
+      "updated": "2024-04-07T00:56:53Z",
+      "published": "2023-09-29T17:59:56Z",
+      "verification_note": "Verified against ICLR 2024 conference PDF, cross-checked against arXiv HTML. Pinned arXiv version is latest as of 2026-11-24."
+    },
+    "2310.08560": {
+      "version": "v2",
+      "pinned_id": "2310.08560v2",
+      "title": "MemGPT: Towards LLMs as Operating Systems",
+      "updated": "2024-02-12T18:59:46Z",
+      "published": "2023-10-12T17:51:32Z"
+    },
+    "2210.17323": {
+      "version": "v2",
+      "pinned_id": "2210.17323v2",
+      "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+      "updated": "2023-03-22T13:10:47Z",
+      "published": "2022-10-31T13:42:40Z"
+    },
+    "2212.10560": {
+      "version": "v2",
+      "pinned_id": "2212.10560v2",
+      "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+      "updated": "2023-05-25T23:50:07Z",
+      "published": "2022-12-20T18:59:19Z"
+    },
+    "2101.00436": {
+      "version": "v3",
+      "pinned_id": "2101.00436v3",
+      "title": "Baleen: Robust Multi-Hop Reasoning at Scale via Condensed Retrieval",
+      "updated": "2022-07-10T17:40:32Z",
+      "published": "2021-01-02T11:52:20Z"
+    },
+    "1706.03762": {
+      "version": "v7",
+      "pinned_id": "1706.03762v7",
+      "title": "Attention Is All You Need",
+      "updated": "2023-08-02T00:41:18Z",
+      "published": "2017-06-12T17:57:34Z"
+    },
+    "1911.02150": {
+      "version": "v1",
+      "pinned_id": "1911.02150v1",
+      "title": "Fast Transformer Decoding: One Write-Head is All You Need",
+      "updated": "2019-11-06T00:19:05Z",
+      "published": "2019-11-06T00:19:05Z"
+    },
+    "2210.03629": {
+      "version": "v3",
+      "pinned_id": "2210.03629v3",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "updated": "2023-03-10T01:00:17Z",
+      "published": "2022-10-06T01:00:32Z"
+    },
+    "2305.14314": {
+      "version": "v1",
+      "pinned_id": "2305.14314v1",
+      "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "updated": "2023-05-23T17:50:33Z",
+      "published": "2023-05-23T17:50:33Z"
+    },
+    "2307.16789": {
+      "version": "v2",
+      "pinned_id": "2307.16789v2",
+      "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+      "updated": "2023-10-03T14:45:48Z",
+      "published": "2023-07-31T15:56:53Z"
+    },
+    "2310.06825": {
+      "version": "v1",
+      "pinned_id": "2310.06825v1",
+      "title": "Mistral 7B",
+      "updated": "2023-10-10T17:54:58Z",
+      "published": "2023-10-10T17:54:58Z"
+    },
+    "2310.06770": {
+      "version": "v3",
+      "pinned_id": "2310.06770v3",
+      "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "updated": "2024-11-11T23:05:04Z",
+      "published": "2023-10-10T16:47:29Z"
+    },
+    "1909.11942": {
+      "version": "v6",
+      "pinned_id": "1909.11942v6",
+      "title": "ALBERT: A Lite BERT for Self-supervised Learning of Language Representations",
+      "updated": "2020-02-09T03:00:18Z",
+      "published": "2019-09-26T07:06:13Z"
+    },
+    "2308.03688": {
+      "version": "v3",
+      "pinned_id": "2308.03688v3",
+      "title": "AgentBench: Evaluating LLMs as Agents",
+      "updated": "2025-10-04T03:54:18Z",
+      "published": "2023-08-07T16:08:11Z",
+      "verification_note": "Verified against ICLR 2024 conference PDF; quoted passage also matches arXiv abstract. Pinned arXiv version is latest as of 2026-11-24."
+    },
+    "2203.07852": {
+      "version": "v3",
+      "pinned_id": "2203.07852v3",
+      "title": "Block-Recurrent Transformers",
+      "updated": "2022-11-02T00:35:56Z",
+      "published": "2022-03-11T23:44:33Z"
+    },
+    "2111.00396": {
+      "version": "v3",
+      "pinned_id": "2111.00396v3",
+      "title": "Efficiently Modeling Long Sequences with Structured State Spaces",
+      "updated": "2022-08-05T17:54:38Z",
+      "published": "2021-10-31T03:32:18Z"
+    },
+    "2208.07339": {
+      "version": "v2",
+      "pinned_id": "2208.07339v2",
+      "title": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+      "updated": "2022-11-10T18:14:31Z",
+      "published": "2022-08-15T17:08:50Z"
+    },
+    "1909.01377": {
+      "version": "v2",
+      "pinned_id": "1909.01377v2",
+      "title": "Deep Equilibrium Models",
+      "updated": "2019-10-28T22:25:01Z",
+      "published": "2019-09-03T18:02:50Z"
+    },
+    "2301.13196": {
+      "version": "v1",
+      "pinned_id": "2301.13196v1",
+      "title": "Looped Transformers as Programmable Computers",
+      "updated": "2023-01-30T18:57:31Z",
+      "published": "2023-01-30T18:57:31Z"
+    },
+    "2212.08073": {
+      "version": "v1",
+      "pinned_id": "2212.08073v1",
+      "title": "Constitutional AI: Harmlessness from AI Feedback",
+      "updated": "2022-12-15T06:19:23Z",
+      "published": "2022-12-15T06:19:23Z"
+    },
+    "2309.06180": {
+      "version": "v1",
+      "pinned_id": "2309.06180v1",
+      "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "updated": "2023-09-12T12:50:04Z",
+      "published": "2023-09-12T12:50:04Z"
+    },
+    "2306.02272": {
+      "version": "v4",
+      "pinned_id": "2306.02272v4",
+      "title": "OWQ: Outlier-Aware Weight Quantization for Efficient Fine-Tuning and Inference of Large Language Models",
+      "updated": "2024-01-24T02:53:27Z",
+      "published": "2023-06-04T06:33:13Z"
+    },
+    "1707.06347": {
+      "version": "v2",
+      "pinned_id": "1707.06347v2",
+      "title": "Proximal Policy Optimization Algorithms",
+      "updated": "2017-08-28T09:20:06Z",
+      "published": "2017-07-20T02:32:33Z"
+    },
+    "2308.14508": {
+      "version": "v2",
+      "pinned_id": "2308.14508v2",
+      "title": "LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding",
+      "updated": "2024-06-19T04:00:32Z",
+      "published": "2023-08-28T11:53:40Z",
+      "verification_note": "Verified against ACL 2024 conference PDF, cross-checked against arXiv HTML. Pinned arXiv version is latest as of 2026-11-24."
+    },
+    "2305.18290": {
+      "version": "v3",
+      "pinned_id": "2305.18290v3",
+      "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "updated": "2024-07-29T22:26:36Z",
+      "published": "2023-05-29T17:57:46Z"
+    },
+    "2307.08691": {
+      "version": "v1",
+      "pinned_id": "2307.08691v1",
+      "title": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+      "updated": "2023-07-17T17:50:36Z",
+      "published": "2023-07-17T17:50:36Z"
+    },
+    "2302.10866": {
+      "version": "v3",
+      "pinned_id": "2302.10866v3",
+      "title": "Hyena Hierarchy: Towards Larger Convolutional Language Models",
+      "updated": "2023-04-19T20:08:39Z",
+      "published": "2023-02-21T18:29:25Z"
+    },
+    "2308.00352": {
+      "version": "v1",
+      "pinned_id": "2308.00352v1",
+      "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+      "updated": "2024-11-01T14:36:52Z",
+      "published": "2023-08-01T07:49:10Z",
+      "latest_as_of_2026_11_24": "v7",
+      "verification_note": "ChatGPT verified Q39 against arXiv v1 PDF (latest PDF exceeded retrieval size limit); latest as of 2026-11-24 is v7. Pinned to v1, the version actually checked."
+    },
+    "2310.03714": {
+      "version": "v1",
+      "pinned_id": "2310.03714v1",
+      "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+      "updated": "2023-10-05T17:37:25Z",
+      "published": "2023-10-05T17:37:25Z"
+    },
+    "2307.13854": {
+      "version": "v4",
+      "pinned_id": "2307.13854v4",
+      "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+      "updated": "2024-04-16T15:13:18Z",
+      "published": "2023-07-25T22:59:32Z"
+    },
+    "2307.07924": {
+      "version": "v5",
+      "pinned_id": "2307.07924v5",
+      "title": "ChatDev: Communicative Agents for Software Development",
+      "updated": "2024-06-05T13:23:49Z",
+      "published": "2023-07-16T02:11:34Z"
+    },
+    "2306.00978": {
+      "version": "v1",
+      "pinned_id": "2306.00978v1",
+      "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+      "updated": "2026-04-25T06:58:16Z",
+      "published": "2023-06-01T17:59:10Z",
+      "latest_as_of_2026_11_24": "v6",
+      "verification_note": "ChatGPT verified Q28/Q64 against arXiv v1 PDF (latest PDF exceeded retrieval size limit); latest as of 2026-11-24 is v6. Pinned to v1, the version actually checked."
+    },
+    "2309.00267": {
+      "version": "v3",
+      "pinned_id": "2309.00267v3",
+      "title": "RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback",
+      "updated": "2024-09-03T14:01:54Z",
+      "published": "2023-09-01T05:53:33Z"
+    },
+    "2305.13245": {
+      "version": "v3",
+      "pinned_id": "2305.13245v3",
+      "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+      "updated": "2023-12-23T17:55:11Z",
+      "published": "2023-05-22T17:16:38Z"
+    },
+    "2303.11366": {
+      "version": "v4",
+      "pinned_id": "2303.11366v4",
+      "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "updated": "2023-10-10T05:21:45Z",
+      "published": "2023-03-20T18:08:50Z"
+    },
+    "2211.10438": {
+      "version": "v7",
+      "pinned_id": "2211.10438v7",
+      "title": "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models",
+      "updated": "2024-03-29T19:21:58Z",
+      "published": "2022-11-18T18:59:33Z"
+    },
+    "2212.10509": {
+      "version": "v2",
+      "pinned_id": "2212.10509v2",
+      "title": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions",
+      "updated": "2023-06-23T00:59:13Z",
+      "published": "2022-12-20T18:26:34Z"
+    },
+    "1312.5602": {
+      "version": "v1",
+      "pinned_id": "1312.5602v1",
+      "title": "Playing Atari with Deep Reinforcement Learning",
+      "updated": "2013-12-19T16:00:08Z",
+      "published": "2013-12-19T16:00:08Z"
+    },
+    "1807.03819": {
+      "version": "v3",
+      "pinned_id": "1807.03819v3",
+      "title": "Universal Transformers",
+      "updated": "2019-03-05T16:46:19Z",
+      "published": "2018-07-10T18:39:15Z"
+    },
+    "2203.02155": {
+      "version": "v1",
+      "pinned_id": "2203.02155v1",
+      "title": "Training language models to follow instructions with human feedback",
+      "updated": "2022-03-04T07:04:42Z",
+      "published": "2022-03-04T07:04:42Z"
+    },
+    "2306.03078": {
+      "version": "v1",
+      "pinned_id": "2306.03078v1",
+      "title": "SpQR: A Sparse-Quantized Representation for Near-Lossless LLM Weight Compression",
+      "updated": "2023-06-05T17:53:28Z",
+      "published": "2023-06-05T17:53:28Z"
+    },
+    "2205.14135": {
+      "version": "v2",
+      "pinned_id": "2205.14135v2",
+      "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "updated": "2022-06-23T17:53:32Z",
+      "published": "2022-05-27T17:53:09Z"
+    },
+    "2107.05407": {
+      "version": "v2",
+      "pinned_id": "2107.05407v2",
+      "title": "PonderNet: Learning to Ponder",
+      "updated": "2021-09-02T08:48:41Z",
+      "published": "2021-07-12T13:24:03Z"
+    },
+    "2106.09685": {
+      "version": "v2",
+      "pinned_id": "2106.09685v2",
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "updated": "2021-10-16T18:40:34Z",
+      "published": "2021-06-17T17:37:18Z"
+    },
+    "1603.08983": {
+      "version": "v6",
+      "pinned_id": "1603.08983v6",
+      "title": "Adaptive Computation Time for Recurrent Neural Networks",
+      "updated": "2017-02-21T16:21:21Z",
+      "published": "2016-03-29T22:09:00Z"
+    },
+    "1712.01815": {
+      "version": "v1",
+      "pinned_id": "1712.01815v1",
+      "title": "Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm",
+      "updated": "2017-12-05T18:45:38Z",
+      "published": "2017-12-05T18:45:38Z"
+    },
+    "2305.17888": {
+      "version": "v1",
+      "pinned_id": "2305.17888v1",
+      "title": "LLM-QAT: Data-Free Quantization Aware Training for Large Language Models",
+      "updated": "2023-05-29T05:22:11Z",
+      "published": "2023-05-29T05:22:11Z"
+    },
+    "2305.13048": {
+      "version": "v2",
+      "pinned_id": "2305.13048v2",
+      "title": "RWKV: Reinventing RNNs for the Transformer Era",
+      "updated": "2023-12-11T03:58:56Z",
+      "published": "2023-05-22T13:57:41Z"
+    },
+    "2403.07691": {
+      "version": "v2",
+      "pinned_id": "2403.07691v2",
+      "title": "ORPO: Monolithic Preference Optimization without Reference Model",
+      "updated": "2024-03-14T07:47:08Z",
+      "published": "2024-03-12T14:34:08Z"
+    },
+    "2405.15793": {
+      "version": "v3",
+      "pinned_id": "2405.15793v3",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+      "updated": "2024-11-11T20:01:15Z",
+      "published": "2024-05-06T17:41:33Z"
+    },
+    "2503.24290": {
+      "version": "v2",
+      "pinned_id": "2503.24290v2",
+      "title": "Open-Reasoner-Zero: An Open Source Approach to Scaling Up Reinforcement Learning on the Base Model",
+      "updated": "2025-07-05T09:01:04Z",
+      "published": "2025-03-31T16:36:05Z"
+    },
+    "2507.10524": {
+      "version": "v3",
+      "pinned_id": "2507.10524v3",
+      "title": "Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation",
+      "updated": "2025-10-25T14:12:56Z",
+      "published": "2025-07-14T17:49:00Z"
+    },
+    "2512.07611": {
+      "version": "v1",
+      "pinned_id": "2512.07611v1",
+      "title": "Comparative Analysis and Parametric Tuning of PPO, GRPO, and DAPO for LLM Reasoning Enhancement",
+      "updated": "2025-12-08T14:58:19Z",
+      "published": "2025-12-08T14:58:19Z"
+    },
+    "2507.11017": {
+      "version": "v2",
+      "pinned_id": "2507.11017v2",
+      "title": "First-Order Error Matters: Accurate Compensation for Quantized Large Language Models",
+      "updated": "2025-11-14T13:44:04Z",
+      "published": "2025-07-15T06:18:46Z"
+    },
+    "2502.11089": {
+      "version": "v2",
+      "pinned_id": "2502.11089v2",
+      "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
+      "updated": "2025-02-27T09:01:21Z",
+      "published": "2025-02-16T11:53:44Z"
+    },
+    "2411.15124": {
+      "version": "v5",
+      "pinned_id": "2411.15124v5",
+      "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+      "updated": "2025-04-14T22:39:09Z",
+      "published": "2024-11-22T18:44:04Z"
+    },
+    "2310.18313": {
+      "version": "v2",
+      "pinned_id": "2310.18313v2",
+      "title": "FP8-LM: Training FP8 Large Language Models",
+      "updated": "2023-12-19T12:27:58Z",
+      "published": "2023-10-27T17:59:51Z"
+    },
+    "2402.01306": {
+      "version": "v5",
+      "pinned_id": "2402.01306v5",
+      "title": "KTO: Model Alignment as Prospect Theoretic Optimization",
+      "updated": "2026-09-08T01:08:42Z",
+      "published": "2024-02-02T10:53:36Z"
+    },
+    "2405.04434": {
+      "version": "v5",
+      "pinned_id": "2405.04434v5",
+      "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+      "updated": "2024-06-19T06:04:17Z",
+      "published": "2024-05-07T15:56:43Z"
+    },
+    "2407.21783": {
+      "version": "v3",
+      "pinned_id": "2407.21783v3",
+      "title": "The Llama 3 Herd of Models",
+      "updated": "2024-11-23T23:27:33Z",
+      "published": "2024-07-31T17:54:27Z"
+    },
+    "2405.21060": {
+      "version": "v1",
+      "pinned_id": "2405.21060v1",
+      "title": "Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality",
+      "updated": "2024-05-31T17:50:01Z",
+      "published": "2024-05-31T17:50:01Z"
+    },
+    "2402.13718": {
+      "version": "v3",
+      "pinned_id": "2402.13718v3",
+      "title": "$\\infty$Bench: Extending Long Context Evaluation Beyond 100K Tokens",
+      "updated": "2024-02-24T15:07:55Z",
+      "published": "2024-02-21T11:30:29Z"
+    },
+    "2405.14734": {
+      "version": "v3",
+      "pinned_id": "2405.14734v3",
+      "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward",
+      "updated": "2024-11-01T20:05:19Z",
+      "published": "2024-05-23T16:01:46Z"
+    },
+    "2412.15204": {
+      "version": "v2",
+      "pinned_id": "2412.15204v2",
+      "title": "LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks",
+      "updated": "2025-01-03T11:44:51Z",
+      "published": "2024-12-19T18:59:17Z"
+    },
+    "2404.06654": {
+      "version": "v3",
+      "pinned_id": "2404.06654v3",
+      "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+      "updated": "2024-08-06T21:48:58Z",
+      "published": "2024-04-09T23:41:27Z"
+    },
+    "2409.15647": {
+      "version": "v5",
+      "pinned_id": "2409.15647v5",
+      "title": "Looped Transformers for Length Generalization",
+      "updated": "2025-05-12T03:51:20Z",
+      "published": "2024-09-24T01:21:17Z"
+    },
+    "2610.42147": {
+      "version": "v2",
+      "pinned_id": "2610.42147v2",
+      "title": "Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention",
+      "updated": "2026-11-03T12:37:59Z",
+      "published": "2026-10-30T17:59:34Z"
+    },
+    "2402.03300": {
+      "version": "v3",
+      "pinned_id": "2402.03300v3",
+      "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+      "updated": "2024-04-27T15:25:53Z",
+      "published": "2024-02-05T18:55:32Z"
+    },
+    "2312.00752": {
+      "version": "v2",
+      "pinned_id": "2312.00752v2",
+      "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+      "updated": "2024-05-31T17:55:27Z",
+      "published": "2023-12-01T18:01:34Z"
+    },
+    "2402.01030": {
+      "version": "v4",
+      "pinned_id": "2402.01030v4",
+      "title": "Executable Code Actions Elicit Better LLM Agents",
+      "updated": "2024-06-07T01:53:07Z",
+      "published": "2024-02-01T21:38:58Z"
+    },
+    "2402.09727": {
+      "version": "v3",
+      "pinned_id": "2402.09727v3",
+      "title": "A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts",
+      "updated": "2024-07-22T05:33:51Z",
+      "published": "2024-02-15T05:40:21Z"
+    },
+    "2409.12122": {
+      "version": "v1",
+      "pinned_id": "2409.12122v1",
+      "title": "Qwen2.5-Math Technical Report: Toward Mathematical Expert Model via Self-Improvement",
+      "updated": "2024-09-18T16:45:37Z",
+      "published": "2024-09-18T16:45:37Z"
+    },
+    "2503.20783": {
+      "version": "v2",
+      "pinned_id": "2503.20783v2",
+      "title": "Understanding R1-Zero-Like Training: A Critical Perspective",
+      "updated": "2025-10-06T09:30:03Z",
+      "published": "2025-03-26T17:59:14Z"
+    },
+    "2501.12948": {
+      "version": "v2",
+      "pinned_id": "2501.12948v2",
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "updated": "2026-01-04T03:57:36Z",
+      "published": "2025-01-22T15:19:35Z"
+    },
+    "2412.19437": {
+      "version": "v2",
+      "pinned_id": "2412.19437v2",
+      "title": "DeepSeek-V3 Technical Report",
+      "updated": "2025-02-18T17:26:38Z",
+      "published": "2024-12-27T04:03:16Z"
+    },
+    "2404.07972": {
+      "version": "v2",
+      "pinned_id": "2404.07972v2",
+      "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+      "updated": "2024-05-30T08:55:12Z",
+      "published": "2024-04-11T17:56:05Z",
+      "verification_note": "Verified against NeurIPS 2024 conference PDF, cross-checked against arXiv HTML. Pinned arXiv version is latest as of 2026-11-24."
+    },
+    "2611.10866": {
+      "version": "v1",
+      "pinned_id": "2611.10866v1",
+      "title": "The Surprising Effectiveness of Deleting Weights in LLM Post-Training",
+      "updated": "2026-11-07T17:33:20Z",
+      "published": "2026-11-07T17:33:20Z"
+    },
+    "2402.17764": {
+      "version": "v1",
+      "pinned_id": "2402.17764v1",
+      "title": "The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits",
+      "updated": "2024-02-27T18:56:19Z",
+      "published": "2024-02-27T18:56:19Z"
+    },
+    "2502.05171": {
+      "version": "v2",
+      "pinned_id": "2502.05171v2",
+      "title": "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
+      "updated": "2025-02-17T17:14:04Z",
+      "published": "2025-02-07T18:55:02Z"
+    },
+    "2502.17416": {
+      "version": "v1",
+      "pinned_id": "2502.17416v1",
+      "title": "Reasoning with Latent Thoughts: On the Power of Looped Transformers",
+      "updated": "2025-02-24T18:49:05Z",
+      "published": "2025-02-24T18:49:05Z"
+    },
+    "2503.14476": {
+      "version": "v2",
+      "pinned_id": "2503.14476v2",
+      "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+      "updated": "2025-05-20T01:37:34Z",
+      "published": "2025-03-18T17:49:06Z"
+    },
+    "2407.16741": {
+      "version": "v3",
+      "pinned_id": "2407.16741v3",
+      "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+      "updated": "2025-04-18T18:14:31Z",
+      "published": "2024-07-23T17:50:43Z"
+    },
+    "2406.12045": {
+      "version": "v1",
+      "pinned_id": "2406.12045v1",
+      "title": "$\u03c4$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "updated": "2024-06-17T19:33:08Z",
+      "published": "2024-06-17T19:33:08Z"
+    },
+    "2311.16442": {
+      "version": "v4",
+      "pinned_id": "2311.16442v4",
+      "title": "Fast and Efficient 2-bit LLM Inference on GPU: 2/4/16-bit in a Weight Matrix with Asynchronous Dequantization",
+      "updated": "2024-11-09T12:09:55Z",
+      "published": "2023-11-28T02:44:59Z"
+    },
+    "2402.12354": {
+      "version": "v2",
+      "pinned_id": "2402.12354v2",
+      "title": "LoRA+: Efficient Low Rank Adaptation of Large Models",
+      "updated": "2024-07-04T18:33:00Z",
+      "published": "2024-02-19T18:33:49Z"
+    },
+    "2412.15115": {
+      "version": "v2",
+      "pinned_id": "2412.15115v2",
+      "title": "Qwen2.5 Technical Report",
+      "updated": "2025-01-03T02:18:21Z",
+      "published": "2024-12-19T17:56:09Z"
+    },
+    "2407.08608": {
+      "version": "v2",
+      "pinned_id": "2407.08608v2",
+      "title": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+      "updated": "2024-07-12T22:15:02Z",
+      "published": "2024-07-11T15:44:48Z"
+    },
+    "2404.07143": {
+      "version": "v2",
+      "pinned_id": "2404.07143v2",
+      "title": "Leave No Context Behind: Efficient Infinite Context Transformers with Infini-attention",
+      "updated": "2024-08-09T22:37:25Z",
+      "published": "2024-04-10T16:18:42Z"
+    },
+    "2505.22312": {
+      "version": "v2",
+      "pinned_id": "2505.22312v2",
+      "title": "Skywork Open Reasoner 1 Technical Report",
+      "updated": "2025-05-29T09:07:33Z",
+      "published": "2025-05-28T12:56:04Z"
+    },
+    "2501.12599": {
+      "version": "v4",
+      "pinned_id": "2501.12599v4",
+      "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+      "updated": "2025-06-03T02:14:54Z",
+      "published": "2025-01-22T02:48:14Z"
+    },
+    "2509.24527": {
+      "version": "v1",
+      "pinned_id": "2509.24527v1",
+      "title": "Training Agents Inside of Scalable World Models",
+      "updated": "2025-09-29T09:42:27Z",
+      "published": "2025-09-29T09:42:27Z"
+    },
+    "2512.24601": {
+      "version": "v3",
+      "pinned_id": "2512.24601v3",
+      "title": "Recursive Language Models",
+      "updated": "2026-05-11T15:26:31Z",
+      "published": "2025-12-31T03:43:41Z"
+    },
+    "2505.19115": {
+      "version": "v2",
+      "pinned_id": "2505.19115v2",
+      "title": "FP4 All the Way: Fully Quantized Training of LLMs",
+      "updated": "2025-08-10T07:10:29Z",
+      "published": "2025-05-25T12:14:25Z"
+    },
+    "2412.06464": {
+      "version": "v3",
+      "pinned_id": "2412.06464v3",
+      "title": "Gated Delta Networks: Improving Mamba2 with Delta Rule",
+      "updated": "2025-03-06T06:57:34Z",
+      "published": "2024-12-09T13:09:04Z"
+    },
+    "2501.19393": {
+      "version": "v3",
+      "pinned_id": "2501.19393v3",
+      "title": "s1: Simple test-time scaling",
+      "updated": "2025-03-01T06:07:39Z",
+      "published": "2025-01-31T18:48:08Z"
+    },
+    "2504.05118": {
+      "version": "v3",
+      "pinned_id": "2504.05118v3",
+      "title": "VAPO: Efficient and Reliable Reinforcement Learning for Advanced Reasoning Tasks",
+      "updated": "2025-04-11T02:54:58Z",
+      "published": "2025-04-07T14:21:11Z"
+    },
+    "2610.26754": {
+      "version": "v1",
+      "pinned_id": "2610.26754v1",
+      "title": "TokenGate: Adapting LLMs for Fast and Memory-Efficient Prefill with Learned Token Pruning",
+      "updated": "2026-10-19T17:15:53Z",
+      "published": "2026-10-19T17:15:53Z"
+    },
+    "2610.13015": {
+      "version": "v1",
+      "pinned_id": "2610.13015v1",
+      "title": "Generalized Proximal Policy Optimization: Unifying LLM RL Algorithms from the Perspective of Divergence",
+      "updated": "2026-10-09T05:17:26Z",
+      "published": "2026-10-09T05:17:26Z"
+    }
+  },
+  "pinning_rule": "Pin the version the evidence was verified against. Default: latest arXiv version as of 2026-11-24. Exception: papers verified against arXiv v1 are pinned to v1 (see verification_note)."
+}

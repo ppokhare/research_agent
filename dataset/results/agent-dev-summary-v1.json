@@ -1,0 +1,14 @@
+{
+  "system": "agent-deepagents",
+  "n_questions": 15,
+  "n_errors": 0,
+  "mean_fact_coverage": 0.931,
+  "mean_citation_precision": 0.817,
+  "mean_citation_recall": 0.856,
+  "mean_tool_calls": 8.0,
+  "mean_latency_s": 94.07,
+  "total_tokens": 1255650,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "embed_model": "BAAI/bge-m3",
+  "recursion_limit": 60
+}

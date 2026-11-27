@@ -1,0 +1,31 @@
+[project]
+name = "research-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "prabesh", email = "p.pokharel1999@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "deepagents>=0.7.41",
+    "faiss-cpu>=1.16.0",
+    "fonttools>=4.68.0",
+    "httpx>=0.28.1",
+    "langchain-openai>=1.8.5",
+    "langchain-openrouter>=0.3.0",
+    "langsmith>=0.16.2",
+    "markdownify>=1.2.4",
+    "openai>=3.59.0",
+    "pypdf>=7.1.1",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+    "tavily-python>=0.8.5",
+]
+
+[project.scripts]
+research-agent = "research_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
