@@ -1,53 +1,59 @@
-# Deep Research Agent vs RAG — ML Literature Review
+# Research Agent vs RAG on recent ML papers
 
-Does an agentic literature-review system actually beat plain RAG on hard,
-multi-hop questions? This repo builds both on the **same closed corpus of
-100 arXiv papers**, with the **same generator model** and the **same
-judge**, so the comparison isolates agentic behaviour: planning, multiple
-searches, per-paper verification, and sub-agent evidence gathering.
-
-By [Prabesh Pokharel](https://github.com/ppokhare).
+Does this agent beat this RAG baseline on hard, multi-hop questions?
+This repo builds both on the **same closed corpus of 100 arXiv papers**,
+with the **same generator model** and the **same judge**, so the
+comparison isolates agentic behaviour: planning, multiple searches,
+per-paper verification, and sub-agent evidence gathering. The claim is
+scoped to this baseline (top-8, single-pass, no reranker) on this frozen
+benchmark — not to RAG in general.
 
 ## Results
 
-Final head-to-head on the frozen TEST 50 (run once, 2026-11-25):
+Final head-to-head on the frozen TEST set (50):
 
-|                         | Agent (Deep Agents) | RAG baseline   | Difference |
-| ----------------------- | ------------------- | -------------- | ---------- |
-| Fact coverage           | **0.838** (130/157) | 0.526 (76/157) | **+0.312** |
-| Citation precision      | 0.835               | 0.769          | +0.066     |
-| Citation recall         | **0.903**           | 0.652          | **+0.251** |
-| Perfect questions       | 31 / 50             | 11 / 50        | +20        |
-| Zero-coverage questions | 1                   | 7              |            |
-| Mean latency            | 88 s                | 43 s           | 2x slower  |
-| Total tokens            | 5,720,622           | 234,414        | ~24x       |
+|                                   | Agent (Deep Agents) | RAG baseline   | Difference   |
+| --------------------------------- | ------------------- | -------------- | ------------ |
+| Mean fact coverage (per question) | **0.838**           | 0.526          | **+0.312**   |
+| Pooled fact coverage (all facts)  | 0.828 (130/157)     | 0.484 (76/157) | +0.344       |
+| Citation precision (mean)         | 0.835               | 0.769          | +0.066       |
+| Citation recall (mean)            | **0.903**           | 0.652          | **+0.251**   |
+| Perfect questions                 | 31 / 50             | 11 / 50        | +20          |
+| Zero-coverage questions           | 1                   | 7              |              |
+| Mean latency                      | 88 s                | 43 s           | 2x slower    |
+| Total tokens (recorded)           | 5,720,622           | 234,414        | 24x recorded |
 
-The coverage gap widened to +0.312 after a retry cleared two of the
-three infrastructure failures (DEV gap was +0.282), so the edge is stable
-across two different question sets, not a DEV artifact. The agent's wins
-are multi-hop synthesis: on questions that need pieces assembled across
-papers, it scores 1.0 where RAG lands at 0.0–0.67. It also wins the
-failure-mode batch (contradictory and temporal questions) clearly. RAG's
-only clean win is one question (q040).
+First pass, before retries: agent mean coverage 0.808, pooled 0.803
+(126/157), 30/50 perfect. The headline numbers above are after retrying
+the 3 infrastructure-failed questions at recursion limit 100 — q047
+cleared to 3/3, q013 to 1/2, q027 still 0/3. So the first-pass gap was
++0.282 (the same as the DEV gap); the retries widened it to +0.312. The
+agent's wins are multi-hop synthesis: on questions that need pieces
+assembled across papers, it scores 1.0 where RAG lands at 0.0–0.67. It
+also wins the failure-mode batch (contradictory and temporal questions)
+clearly. RAG's only clean win is one question (q040).
 
-Two honest caveats:
+Caveats:
 
-- **Retrieval is not the bottleneck on hard questions.** RAG's retrieval
-  recall was actually _better_ on TEST (0.702) than on DEV (0.567), yet its
-  coverage fell. The generator had the evidence and still couldn't assemble
-  the answers. Synthesis, not search, is what the agent adds.
+- **Recorded token totals exclude failed runs.** Error rows record no
+  tokens, so the 5,720,622 above counts only completed questions. The
+  failed q027 retry alone burned 1.37M tokens (LangSmith trace), and the
+  two first-pass failures burned more — true agent usage is at least
+  7.09M tokens, so the true ratio is at least 30x, not the recorded 24x.
+
 - **The agent's 0.838 still has one infrastructure zero.** q027 hits the
-  recursion limit at both 60 and 100 steps (0 tool calls recorded) — a
-  genuine agent-loop failure, not a timeout, and the one question left to
-  diagnose (check its LangSmith trace before raising the limit again). The
-  other two retry targets cleared: q047 went 3/3 and q013 1/2. The first
-  retry attempt had failed differently — all three hit OpenRouter 504
-  timeouts during a window when the model's availability was 0% (per
-  OpenRouter's own status page). Hardest question overall is q013: RAG
-  scored 0/2, the agent 1/2.
+  recursion limit at both 60 and 100 steps — a genuine agent-loop failure,
+  diagnosed from its LangSmith trace: 45 `read_paper` calls re-reading two
+  papers with near-identical queries, 1.37M tokens, no progress per step.
+  The first retry attempt had failed differently — all three hit OpenRouter
+  504 timeouts during a window when the model's availability was 0% (per
+  OpenRouter's own status page). Fix candidates (no-repeat rule, per-paper
+  read cap, tool dedupe) are documented in `prompt-evolution.md` for
+  future work, not applied to TEST — the frozen protocol forbids tuning on
+  TEST. Hardest question overall is q013: RAG scored 0/2, the agent 1/2.
 
-Cost of the win: the agent is 2x slower and ~24x the tokens for +54 facts.
-On the free tier that is $0; on paid API it is the trade-off to price.
+Cost of the win: the agent is 2x slower and 24x the tokens as recorded
+(at least 30x true, see above) for +54 pooled facts.
 
 A fresh re-judge of the 19 imperfect TEST questions agreed with the
 recorded verdicts on 14 and disagreed on 4 (2 each way, net +1 fact) —
@@ -59,7 +65,7 @@ reversal). Full adjudication: `prompt-evolution.md`.
 
 ## How it works
 
-**Corpus.** 100 arXiv papers across 7 topics: attention architectures,
+**Corpus.** 100 recent arXiv papers across 7 topics that I am most intrested currently: attention architectures,
 post-training, RL, loop transformers, low-bit training, agent harnesses,
 and RLM (reasoning language models). Every paper's exact version is pinned
 (`dataset/corpus-versions-pinned.json`) — the eval ingests pinned versions,
@@ -67,18 +73,13 @@ not "latest", so results reproduce.
 
 **RAG baseline** (`rag.py`). bge-m3 embeddings (1024-dim) → FAISS
 IndexFlatIP over 9,419 chunks → top-8 retrieval → Nemotron-3-Ultra answers
-with `[arXiv:ID]` citations. No reranker, no tools, no planning. The
-embedder choice is deliberate: NV-Embed-v2 is stronger but ~15 GB and does
-not fit a 16 GB machine; bge-m3 is a credible retriever, chosen so the
-baseline is a fair opponent, not a strawman. (`EMBED_MODEL` switches to
-NV-Embed-v2 on a bigger machine.)
+with `[arXiv:ID]` citations. No reranker, no tools, no planning.
 
 **Agent** (`agent.py`, `tools.py`). LangChain Deep Agents SDK, same
 generator model as the baseline. Two corpus tools, both over the same FAISS
 index: `search_corpus` (semantic search over all chunks) and `read_paper`
 (fetch and verify passages from one paper before citing it), plus a
-`paper_reader` subagent for parallel evidence gathering. No web access —
-Track A is closed-corpus by design. The system prompt's workflow: break
+`paper_reader` subagent for parallel evidence gathering. No web access. The system prompt's workflow: break
 the question into claims, search several ways, verify every fact with
 `read_paper`, report each paper's own stated result, report both sides when
 papers disagree, and re-read the question for completeness before
@@ -92,10 +93,19 @@ finalizing.
   answer (one judge call per question, all facts at once), using the gold
   answer and verbatim evidence passages as reference.
 - _Retrieval recall_ (RAG only) — supporting papers present in top-k.
+  Paper-level only: it shows the right papers were retrieved, not that
+  the needed passages were.
 
 Scoring is on `required_facts`, never on verbatim gold match: an answer
 that correctly challenges an unsupported premise must not score lower than
 one reproducing a flawed gold.
+
+Judge failures (API error, timeout, malformed verdict) raise an error and
+are recorded separately (`judge_error` on the row, coverage null) — never
+scored as the agent supporting zero facts. `scoring.py` validates the
+judge's response strictly: fact IDs must be exactly 1..n, and each
+verdict must be a real JSON boolean (a string `"false"` is truthy in
+Python and must never be coerced).
 
 **Observability.** LangSmith tracing throughout (tokens, latency, tool
 calls) — the agent's steps, the RAG answers, and the judge calls.
@@ -112,19 +122,12 @@ calls) — the agent's steps, the RAG answers, and the judge calls.
   manifest: `dataset/eval-freeze-manifest.md`.
 - DEV is for building and tuning. TEST runs once, at the end, for the final
   report — never tune on it.
-- 8 question rewrites were accepted during verification (false-premise /
-  out-of-corpus fixes). 6 papers are verified against conference PDFs
-  rather than arXiv (arXiv PDF size limits) — see the freeze manifest.
 
 **Prompt evolution.** The agent's prompt was hand-tuned on DEV with a
 version tracker (`prompt-evolution.md`): v1 (0.931) → v2, which adds three
 steps — own-paper attribution, report both sides on disagreement, and a
 completeness check before finalizing. v2 fixed 2 of v1's 6 missed facts and
-cost 1 regression; headline flat (0.929). DSPy was considered and rejected
-for now: the optimizer would need dozens of full evals on a 15-question DEV
-set (overfit risk) and a rewrite of the Deep Agents loop. Few-shot demos
-from v1's own perfect traces and a DSPy pilot on the RAG prompt remain open
-options.
+cost 1 regression; headline flat (0.929).
 
 ## Repo layout
 
@@ -210,11 +213,7 @@ Miss adjudication (DEV):
 uv run --env-file .env python src/research_agent/inspect_misses.py
 ```
 
-## Status
+## future plans
 
-- **Track A (closed corpus, RAG vs agent) — done.** Results above.
-- Track B (open web vs ChatGPT / Claude research apps, manual, small
-  subset) — deferred.
-- Hugging Face dataset upload — deferred until the project is done.
-- The companion project, Qwen post-training (SFT vs RL / on-policy
-  distillation via Tinker), lives separately and is not in this repo.
+- closed corpus, RAG vs agent — done.
+- open web vs ChatGPT/ Claude research.
